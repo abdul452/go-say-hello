@@ -1,5 +1,18 @@
 cara release modul 
+go mod init github.com/abdul452/go-say-hello
 ketik di terminal
 git tag v1.0.0
 lalu push
 git push origin tag v.1.0.0
+
+untuk update cukup ubah tag nya
+git tag v1.5.0
+lalu push
+git push origin tag v.1.5.0
+
+nah untuk major upgrade sebaiknya ubah nama modul nya. contoh
+go mod init github.com/abdul452/go-say-hello/v2 
+dibelakang nya tambahkan /v2
+lalu update tag nya
+git tag v2.0.0
+git push origin tag v2.0.0
