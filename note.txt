@@ -1,0 +1,5 @@
+cara release modul 
+ketik di terminal
+git tag v1.0.0
+lalu push
+git push origin tag v.1.0.0
